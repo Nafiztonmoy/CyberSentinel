@@ -1,0 +1,44 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local databases, secrets & temporary exports
+*.db
+*.sqlite3
+data/
+.env
+.streamlit/secrets.toml
+*.log.tmp
+exports/
+
+# Additional security and privacy protection
+.env.*
+!.env.example
+*.sqlite
+*.db-wal
+*.db-shm
+*.pem
+*.key
+*.log
+uploads/
+logs/
+reports/private/
+
+# Preserve automated test fixtures
+!tests/fixtures/**/*.log
+/docs/reports/*.pdf

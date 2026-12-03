@@ -1,0 +1,6 @@
+Dec  2 08:00:12 bastion-01 sshd[2001]: Accepted publickey for alice from 192.0.2.10 port 51422 ssh2: ED25519 SHA256:examplekey1
+Dec  2 08:15:00 bastion-01 sshd[2002]: Failed password for bob from 192.0.2.15 port 52310 ssh2
+Dec  2 08:15:18 bastion-01 sshd[2002]: Accepted password for bob from 192.0.2.15 port 52310 ssh2
+Dec  2 09:00:00 bastion-01 sshd[2003]: Accepted publickey for carol from 2001:db8::10 port 49152 ssh2: RSA SHA256:examplekey2
+Dec  2 11:30:45 bastion-01 sshd[2004]: Failed password for dave from 198.51.100.12 port 50001 ssh2
+Dec  2 11:31:02 bastion-01 sshd[2004]: Accepted password for dave from 198.51.100.12 port 50001 ssh2
